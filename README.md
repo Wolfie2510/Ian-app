@@ -1,5 +1,7 @@
 # Ian-app
 
-Finished the DB
-Next is controllers 
+Finished the DB;
+
+Next is controllers;
+
 Then frontend
